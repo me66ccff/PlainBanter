@@ -1,0 +1,74 @@
+/* Admin Nav
+   侧栏导航表格：位置 / 页面 / 导航名称 / 后缀 / 显示。
+   外框、表头、分隔线、悬停见 form.css 的 .admin-table；这里只定义列与单元格。
+*/
+
+.admin-nav-table {
+  --admin-nav-col-order: 56px;
+  --admin-nav-col-page: 104px;
+  --admin-nav-col-ornament: 64px;
+  --admin-nav-col-visible: 48px;
+}
+
+.admin-nav-header,
+.admin-nav-row {
+  grid-template-columns:
+    var(--admin-nav-col-order)
+    var(--admin-nav-col-page)
+    minmax(0, 1fr)
+    var(--admin-nav-col-ornament)
+    var(--admin-nav-col-visible);
+  grid-template-areas: 'order page label ornament visible';
+}
+
+/* 表头与列内容对齐方式一致：页面列左对齐，其余各列居中。 */
+.admin-nav-header__center {
+  text-align: center;
+}
+
+.admin-nav-cell {
+  display: block;
+  min-width: 0;
+}
+
+.admin-nav-cell--order {
+  grid-area: order;
+}
+
+.admin-nav-cell--page {
+  grid-area: page;
+  color: var(--muted);
+  font-size: var(--admin-text-sm);
+  overflow-wrap: anywhere;
+}
+
+.admin-nav-cell--label {
+  grid-area: label;
+}
+
+.admin-nav-cell--ornament {
+  grid-area: ornament;
+}
+
+.admin-nav-cell--visible {
+  grid-area: visible;
+  display: flex;
+  justify-content: center;
+}
+
+.admin-nav-order,
+.admin-nav-label,
+.admin-nav-ornament {
+  text-align: center;
+}
+
+/* 窄容器：位置 / 页面 / 显示一行，导航名称与后缀第二行。 */
+@container admin-theme-form (max-width: 520px) {
+  .admin-nav-row {
+    grid-template-columns: var(--admin-nav-col-order) minmax(0, 1fr) var(--admin-nav-col-ornament);
+    grid-template-areas:
+      'order page visible'
+      'label label ornament';
+    row-gap: 8px;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "plainbanter",
+  "description": "随手记下的东西。",
+  "defaultLocale": "zh-CN",
+  "footer": {
+    "startYear": 2026,
+    "showCurrentYear": true,
+    "copyright": "ZhiYu · plainbanter"
+  },
+  "adminOverview": {
+    "publicVisible": true,
+    "hiddenMessage": "作者暂未公开此页面。"
+  },
+  "favicon": {
+    "svg": null,
+    "png": null,
+    "appleTouchIcon": null
+  },
+  "socialLinks": {
+    "github": "https://github.com/me66ccff",
+    "x": "",
+    "email": "",
+    "presetOrder": {
+      "github": 1,
+      "x": 2,
+      "email": 3
+    },
+    "custom": []
+  }
+}

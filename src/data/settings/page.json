@@ -1,0 +1,26 @@
+{
+  "essay": {
+    "title": "文章",
+    "subtitle": "长一点的东西"
+  },
+  "archive": {
+    "title": "归档",
+    "subtitle": null
+  },
+  "bits": {
+    "title": "微言",
+    "subtitle": "短句与碎片",
+    "defaultAuthor": {
+      "name": "ZhiYu",
+      "avatar": "author/avatar.webp"
+    }
+  },
+  "memo": {
+    "title": null,
+    "subtitle": null
+  },
+  "about": {
+    "title": "关于",
+    "subtitle": null
+  }
+}
