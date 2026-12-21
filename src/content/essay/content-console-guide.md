@@ -6,6 +6,7 @@ date: 2026-06-13
 updatedAt: 2026-08-10
 tags: [ "Content Console", "指南" ]
 draft: false
+cover: /bits/2a22217e-0bb5-4376-923c-9ce35b4dd567.png
 ---
 
 astro-whono 提供一个本地 Content Console，用于在开发环境中管理站点的写作内容。

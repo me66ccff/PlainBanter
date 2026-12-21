@@ -14,7 +14,7 @@
     "showDate": true,
     "dateLabel": "发布于：",
     "showTags": true,
-    "showHeaderTags": false,
+    "showHeaderTags": true,
     "showWordCount": true,
     "showReadingTime": true
   },
@@ -36,7 +36,7 @@
     "sidebarDivider": "default"
   },
   "typography": {
-    "readable": "noto-serif-sc",
+    "readable": "noto-sans-sc",
     "copy": "lxgw-wenkai-lite",
     "mono": "system-mono",
     "brand": "serif-georgia"
