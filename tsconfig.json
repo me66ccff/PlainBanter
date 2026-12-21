@@ -1,9 +1,0 @@
-{
-  "extends": "astro/tsconfigs/strictest",
-  "compilerOptions": {
-    "types": ["astro/client"],
-    "paths": {
-      "@/*": ["./src/*"]
-    }
-  }
-}

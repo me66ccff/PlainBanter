@@ -1,4 +1,0 @@
-* text=auto eol=lf
-
-# Content should not affect language stats
-src/content/** linguist-documentation
